@@ -1,6 +1,6 @@
 # Fix CORS Error - Step by Step Guide
 
-## The Problem
+## The Problem 
 You're seeing a CORS (Cross-Origin Resource Sharing) error because Google Apps Script Web Apps have restrictions on GET requests from browsers. 
 
 ## The Solution
